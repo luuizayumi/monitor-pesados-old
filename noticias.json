@@ -1,5 +1,19 @@
 [
   {
+    "id": "8304b55879d81649d2baf589d1da263e",
+    "titulo": "Scania leva eixo de ônibus para a fábrica e oferece opção de rebaixamento em caminhões",
+    "link": "https://www.autodata.com.br/mobility/2026/11/30/scania-leva-eixo-de-onibus-para-a-fabrica-e-oferece-opcao-de-rebaixamento-em-caminhoes/141525/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-11-30T15:59:36.068269"
+  },
+  {
+    "id": "b605d86517f00e20517b5fec8c004fa9",
+    "titulo": "2.Caminhões levam 870 mil toneladas de açúcar para Santos sem precisar de diesel",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-levam-870-mil-toneladas-de-acucar-para-santos-sem-precisar-de-diesel/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-11-30T15:59:37.694347"
+  },
+  {
     "id": "83e3776f08a3ab4abbbb27dbf6f709d4",
     "titulo": "Ônibus Mercedes-Benz poderão rodar com baterias blade da BYD fabricadas no Brasil em 2027",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/onibus-mercedes-benz-poderao-rodar-com-baterias-blade-da-byd-fabricadas-no-brasil-em-2027/",
@@ -6984,19 +6998,5 @@
     "link": "https://frotanews.com.br/frota-agro-scania-g-460-6x6/",
     "fonte": "Frota News",
     "data_coleta": "2026-05-26T10:04:23.502246"
-  },
-  {
-    "id": "655f02aed495ae62e2378738015ce573",
-    "titulo": "Volkswagen Caminhões amplia automação e digitalização em fábrica",
-    "link": "https://automotivebusiness.com.br/noticias/volkswagen-caminhoes-amplia-automacao-e-digitalizacao-em-fabrica",
-    "fonte": "Automotive Business",
-    "data_coleta": "2026-05-25T21:45:55.632813"
-  },
-  {
-    "id": "b7cfa9e63388dbc5f3ef0dcdf305b264",
-    "titulo": "Por que anunicar na plataforma Frota News?",
-    "link": "https://frotanews.com.br/por-que-anunciar-no-frota-news-2/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-25T14:21:18.143434"
   }
 ]
