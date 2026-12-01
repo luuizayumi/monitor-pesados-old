@@ -1,5 +1,12 @@
 [
   {
+    "id": "b7cfa9e63388dbc5f3ef0dcdf305b264",
+    "titulo": "Por que anunicar na plataforma Frota News?",
+    "link": "https://frotanews.com.br/por-que-anunciar-no-frota-news-2/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-01T06:41:28.974507"
+  },
+  {
     "id": "8304b55879d81649d2baf589d1da263e",
     "titulo": "Scania leva eixo de ônibus para a fábrica e oferece opção de rebaixamento em caminhões",
     "link": "https://www.autodata.com.br/mobility/2026/11/30/scania-leva-eixo-de-onibus-para-a-fabrica-e-oferece-opcao-de-rebaixamento-em-caminhoes/141525/",
@@ -6991,12 +6998,5 @@
     "link": "https://frotanews.com.br/scania-2026/",
     "fonte": "Frota News",
     "data_coleta": "2026-05-26T10:04:23.502231"
-  },
-  {
-    "id": "7ecc2d0f96972e9c0acc47e0acc300c4",
-    "titulo": "G 460 6&#215;6: caminhão da Scania entra no lugar do trator e opera plantadeiras de até 49 linhas",
-    "link": "https://frotanews.com.br/frota-agro-scania-g-460-6x6/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-26T10:04:23.502246"
   }
 ]
