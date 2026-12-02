@@ -1,5 +1,26 @@
 [
   {
+    "id": "6116e5f952d3f2583212a7aff1889218",
+    "titulo": "Faça sua inscrição gratuita para o SELFN: Seminário para Educação Logística | Descarbonização",
+    "link": "https://frotanews.com.br/frotanews-com-br-selfn-2026-seminario/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-02T04:08:57.253638"
+  },
+  {
+    "id": "5967b135e71907d44b86a02fbdb051c1",
+    "titulo": "Por que alguns caminhões e ônibus quebram mesmo com a manutenção em dia?",
+    "link": "https://frotanews.com.br/caminhoes-quebram-mesmo-com-a-manutencao/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-02T04:08:57.253652"
+  },
+  {
+    "id": "4f35fb856c60a6ca656c2305ce6b6dff",
+    "titulo": "Por que Minas Gerais está na mira da BYD para produzir caminhões elétricos?Montadora chinesa negocia nova unidade para vans e caminhões elétricos; reservas de lítio, tradição na indústria automotiva e mineração estão entre os argumentos do Estado contra São Paulo e Rio de Janeiro",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/por-que-minas-gerais-esta-na-mira-da-byd-para-produzir-caminhoes-eletricos/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-02T04:08:57.656316"
+  },
+  {
     "id": "b7cfa9e63388dbc5f3ef0dcdf305b264",
     "titulo": "Por que anunicar na plataforma Frota News?",
     "link": "https://frotanews.com.br/por-que-anunciar-no-frota-news-2/",
@@ -6977,26 +6998,5 @@
     "link": "https://frotanews.com.br/ultimas-noticias-ford/",
     "fonte": "Frota News",
     "data_coleta": "2026-05-28T19:40:20.875926"
-  },
-  {
-    "id": "f232188a97395ee73a7b7c6033dc87d2",
-    "titulo": "A logística da elegância: Ousar sonhar proporciona uma vida elevada em todo o mundo",
-    "link": "https://frotanews.com.br/logistica-da-elegancia-ousar-sonhar-move-o-mundo/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-28T12:32:14.663746"
-  },
-  {
-    "id": "a73c20250de464e5fa0d29ee612d4031",
-    "titulo": "Fras-le lança pastilha EHnergy HD para ônibus elétrico Scania",
-    "link": "https://www.balcaoautomotivo.com/2026/05/26/fras-le-lanca-pastilha-ehnergy-hd-para-onibus-eletrico-scania/",
-    "fonte": "Balcão Automotivo",
-    "data_coleta": "2026-05-26T16:57:50.724126"
-  },
-  {
-    "id": "0bba11fdff04a32ccd735782d3e237e5",
-    "titulo": "Caminhões elétricos da Scania passam a devolver energia à rede em demonstração inédita",
-    "link": "https://frotanews.com.br/scania-2026/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-26T10:04:23.502231"
   }
 ]
