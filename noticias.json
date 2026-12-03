@@ -1,5 +1,19 @@
 [
   {
+    "id": "450ff201873e1f8463cb199188637c11",
+    "titulo": "VW Caminhões e Ônibus estrutura rede de 150 van centers",
+    "link": "https://www.autodata.com.br/noticias/2026/12/02/vw-caminhoes-e-onibus-estrutura-rede-de-150-van-centers/141789/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-03T04:09:15.497628"
+  },
+  {
+    "id": "e66ec40ad4b8bb40c0da63f312fa0408",
+    "titulo": "SELFN 2026 reunirá especialistas para debater descarbonização e formação profissional na logística",
+    "link": "https://frotanews.com.br/seminario-selfn-2026-descarbonizacao-transporte/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-03T04:09:15.848432"
+  },
+  {
     "id": "6116e5f952d3f2583212a7aff1889218",
     "titulo": "Faça sua inscrição gratuita para o SELFN: Seminário para Educação Logística | Descarbonização",
     "link": "https://frotanews.com.br/frotanews-com-br-selfn-2026-seminario/",
@@ -6984,19 +6998,5 @@
     "link": "https://frotanews.com.br/move-brasil/",
     "fonte": "Frota News",
     "data_coleta": "2026-05-29T17:51:24.421159"
-  },
-  {
-    "id": "b43dbd21614b75a2acae59db82ceca89",
-    "titulo": "Empresa vai desenvolver peças até 60% mais leves para caminhões e máquinas agrícolas",
-    "link": "https://automotivebusiness.com.br/inovacao/fornecedora-desenvolver-pecas-ate-60-mais-leves-caminhoes-maquinas-agricolas",
-    "fonte": "Automotive Business",
-    "data_coleta": "2026-05-28T21:58:24.003409"
-  },
-  {
-    "id": "8e0a415f89aa0319810be85b2bc30aa0",
-    "titulo": "Ford acelera no mercado de frotas e celebra 20 mil Transits produzidas no Uruguai",
-    "link": "https://frotanews.com.br/ultimas-noticias-ford/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-28T19:40:20.875926"
   }
 ]
