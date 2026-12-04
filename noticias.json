@@ -1,5 +1,61 @@
 [
   {
+    "id": "8f86f5d06a19e18eadec9aa3ea8434aa",
+    "titulo": "Fabiano Todeschini assume como diretor de rede da Volvo Caminhões",
+    "link": "https://automotivebusiness.com.br/carreira/fabiano-todeschini-assume-como-diretor-de-rede-da-volvo-caminhoes",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T14:03:12.059372"
+  },
+  {
+    "id": "4dff9637c32ef9df59f5e5f645bf9aac",
+    "titulo": "executivosFabiano Todeschini assume como diretor de rede da Volvo Caminhões04/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/fabiano-todeschini-assume-como-diretor-de-rede-da-volvo-caminhoes",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T14:03:12.059385"
+  },
+  {
+    "id": "20be38c25a74ff5487446978fa614b65",
+    "titulo": "executivosFabiano Todeschini assume como diretor de rede da Volvo Caminhões04 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/fabiano-todeschini-assume-como-diretor-de-rede-da-volvo-caminhoes",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T14:03:12.059388"
+  },
+  {
+    "id": "ada9d7afb47d1b1ba16ed5335c01620e",
+    "titulo": "Da paixão a projeto de fábrica, Monfredini Transportes levou a Scania a rebaixar caminhões",
+    "link": "https://www.autodata.com.br/mobility/2026/12/04/da-paixao-a-projeto-de-fabrica-monfredini-transportes-levou-a-scania-a-rebaixar-caminhoes/141837/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-04T14:03:14.086376"
+  },
+  {
+    "id": "f894e9621563e3c0cc867d05de6bc469",
+    "titulo": "Venda de implementos rodoviários recua 3% até novembro",
+    "link": "https://www.autodata.com.br/noticias/2026/12/04/venda-de-implementos-rodoviarios-recua-3-ate-novembro/141988/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-04T14:03:14.086399"
+  },
+  {
+    "id": "8b5f322dd130afd76dba37a6e71808c0",
+    "titulo": "BYD quer fabricar caminhões no Brasil e estuda local; entendaMontadora chinesa vê oportunidades no transporte urbano de cargas e avalia locais para produzir caminhões no País; Minas Gerais negocia investimento de R$ 1 bilhão",
+    "link": "https://www.estadao.com.br/jornal-do-carro/byd-quer-fabricar-caminhoes-no-brasil-e-estuda-local-entenda/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-04T14:03:15.017701"
+  },
+  {
+    "id": "82c8bdfe6389a8f6e77f249fcefa6785",
+    "titulo": "Por que Minas Gerais está na mira da BYD para produzir caminhões elétricos?",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/por-que-minas-gerais-esta-na-mira-da-byd-para-produzir-caminhoes-eletricos/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-04T14:03:15.017714"
+  },
+  {
+    "id": "466dfc474173d57aafe5b0780853012d",
+    "titulo": "3.BYD quer fabricar caminhões no Brasil e estuda local; entenda",
+    "link": "https://www.estadao.com.br/jornal-do-carro/byd-quer-fabricar-caminhoes-no-brasil-e-estuda-local-entenda/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-04T14:03:15.017718"
+  },
+  {
     "id": "bc79f7c9844fd3bd1a7ef84aeeac1cb3",
     "titulo": "Teison e RJ Postos firmam parceria para recarga elétrica em postos de combustíveis",
     "link": "https://abve.org.br/teison-brasil-e-rj-postos-firmam-parceria-para-ampliar-a-recarga-eletrica-em-postos-de-combustiveis-no-rio/",
@@ -6942,61 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/veja-os-caminhoes-4x2-para-bitrem-de-6-eixos-disponiveis-no-brasil/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-04T17:29:25.231007"
-  },
-  {
-    "id": "64280e636746e9b419f17c93fcf25098",
-    "titulo": "Comparativo técnico dos ônibus da Seleção na Copa do Mundo 2026: VW Volksbus 18.320 x Temsa TS45",
-    "link": "https://frotanews.com.br/onibus-selecao/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-04T14:06:48.757835"
-  },
-  {
-    "id": "1b56056ea04462805a4e863529c48e0a",
-    "titulo": "eActros 600 e NextGenH2: as diferenças entre os caminhões elétricos a bateria e hidrogênio da Mercedes-Benz",
-    "link": "https://frotanews.com.br/caminhoes-eletricos-eactros-600-e-nextgenh2/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-04T14:06:48.757849"
-  },
-  {
-    "id": "c21ce29819e90de66f7e422e0953ce60",
-    "titulo": "Caminhão elétrico Mercedes-Benz eActros Lowliner chega em 2026 com foco em carga volumétrica",
-    "link": "https://frotanews.com.br/ultimas-noticias-mercedes-benz/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-04T14:06:48.757854"
-  },
-  {
-    "id": "88c261f3d31923e52eb957b6078941bf",
-    "titulo": "4.Saúde mental dos caminhoneiros será de responsabilidade das transportadoras",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/saude-mental-dos-caminhoneiros-sera-de-responsabilidade-das-transportadoras/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-04T10:48:40.769554"
-  },
-  {
-    "id": "49594b3a9511eeeccb9b6cb2baeb0ff4",
-    "titulo": "5.Saúde mental dos caminhoneiros será de responsabilidade das transportadoras",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/saude-mental-dos-caminhoneiros-sera-de-responsabilidade-das-transportadoras/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-03T23:07:32.513788"
-  },
-  {
-    "id": "5016943462505d20d5dc19692d5f286d",
-    "titulo": "Em compasso de espera pelos efeitos do Move Brasil 2 venda de caminhões segue em queda",
-    "link": "https://www.autodata.com.br/noticias/2026/06/03/em-compasso-de-espera-pelos-efeitos-do-move-brasil-2-venda-de-caminhoes-segue-em-queda/105411/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-03T20:39:57.240843"
-  },
-  {
-    "id": "cf30ecb44bda546143f1cbad83a9a622",
-    "titulo": "Em poucos dias 15% dos recursos do Move Brasil 2 foram contratadosSegundo Igor Calvet, presidente da Anfavea, mais de R$ 3 bilhões já têm destino para caminhões, ônibus e implementos rodoviáriosLEIA MAIS",
-    "link": "https://www.autodata.com.br/noticias/2026/06/03/em-poucos-dias-15-dos-recursos-do-move-brasil-2-foram-contratados/105423/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-03T17:28:03.849681"
-  },
-  {
-    "id": "6595fd84309ceda07e93313df5c48f89",
-    "titulo": "3.Saúde mental dos caminhoneiros será de responsabilidade das transportadoras",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/saude-mental-dos-caminhoneiros-sera-de-responsabilidade-das-transportadoras/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-03T12:01:39.778085"
   }
 ]
