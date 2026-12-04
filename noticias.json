@@ -1,5 +1,40 @@
 [
   {
+    "id": "bc79f7c9844fd3bd1a7ef84aeeac1cb3",
+    "titulo": "Teison e RJ Postos firmam parceria para recarga elétrica em postos de combustíveis",
+    "link": "https://abve.org.br/teison-brasil-e-rj-postos-firmam-parceria-para-ampliar-a-recarga-eletrica-em-postos-de-combustiveis-no-rio/",
+    "fonte": "ABVE",
+    "data_coleta": "2026-12-04T05:28:32.033743"
+  },
+  {
+    "id": "9db5d16a64a40c2c5802f5b8ad29728d",
+    "titulo": "Fabiano Todeschini é o novo chefe de desenvolvimento de rede da Volvo Caminhões",
+    "link": "https://www.autodata.com.br/noticias/2026/12/03/fabiano-todeschini-e-o-novo-chefe-de-desenvolvimento-de-rede-da-volvo-caminhoes/141964/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-04T05:28:34.161192"
+  },
+  {
+    "id": "68d1c9f7e52fe87b00862ec4975f0b3d",
+    "titulo": "Renovar a frota também é uma decisão de planejamento financeiro",
+    "link": "https://frotanews.com.br/renovar-frota-planejamento-financeiro-consorcio/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-04T05:28:34.376973"
+  },
+  {
+    "id": "b731e1ababab21c3ca309e7c6312615f",
+    "titulo": "Scania NEXT ERA é eleito Caminhão do Ano da China 2027",
+    "link": "https://frotanews.com.br/scania-next-era-caminhao-do-ano-china-2027/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-04T05:28:34.376985"
+  },
+  {
+    "id": "c473d1c31152301317974d4dc8a8c99f",
+    "titulo": "Dunlop apresenta solução de IA para transformar gestão de frotas",
+    "link": "https://www.balcaoautomotivo.com/2026/12/03/dunlop-apresenta-solucao-de-ia-para-transformar-gestao-de-frotas/",
+    "fonte": "Balcão Automotivo",
+    "data_coleta": "2026-12-04T05:28:37.605702"
+  },
+  {
     "id": "450ff201873e1f8463cb199188637c11",
     "titulo": "VW Caminhões e Ônibus estrutura rede de 150 van centers",
     "link": "https://www.autodata.com.br/noticias/2026/12/02/vw-caminhoes-e-onibus-estrutura-rede-de-150-van-centers/141789/",
@@ -6963,40 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/saude-mental-dos-caminhoneiros-sera-de-responsabilidade-das-transportadoras/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-03T12:01:39.778085"
-  },
-  {
-    "id": "7a4c1c1b100f29c31408f4def5d0a966",
-    "titulo": "Desafio Zero Acidentes: transportadoras brasileiras avançam na gestão da segurança com apoio da Volvo",
-    "link": "https://frotanews.com.br/desafio-zero-acidentes-volvo/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-02T22:37:03.040148"
-  },
-  {
-    "id": "ade586d8a657acb27502aa16e5111174",
-    "titulo": "Editorial da Revista Frota News, edição 55: A engrenagem urbana que não desacelera",
-    "link": "https://frotanews.com.br/revista-frota-news-edicao-55/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-31T10:32:39.117512"
-  },
-  {
-    "id": "aaf124c9495a15b51c67da7f1e19e30e",
-    "titulo": "3.Caminhão elétrico eCanter será testado no Brasil com implemento nacional",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-eletrico-ecanter-sera-testado-no-brasil-com-implemento-nacional/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-05-30T04:35:01.590326"
-  },
-  {
-    "id": "dadf7c657efcc4ef49d506057eb9e836",
-    "titulo": "BNDES dá a largada para a segunda etapa do Move Brasil, com R$ 21,2 bilhõesA partir de sexta-feira, 29, interessados em comprar caminhões, ônibus, micro-ônibus e implementos rodoviários podem buscar instituições financeiras para pedir o créditoLEIA MAIS",
-    "link": "https://www.autodata.com.br/noticias/2026/05/29/bndes-da-a-largada-para-a-segunda-etapa-do-move-brasil-com-r-21-2-bilhoes/104718/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-05-29T17:51:24.000206"
-  },
-  {
-    "id": "6e617b4be1c502c3660cb8793f073288",
-    "titulo": "Move Brasil 2 com R$ 21,1 bilhões para renovar frotas de pesados começa a valer a partir de hoje (29/05)",
-    "link": "https://frotanews.com.br/move-brasil/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-05-29T17:51:24.421159"
   }
 ]
