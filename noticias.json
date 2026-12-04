@@ -1,5 +1,61 @@
 [
   {
+    "id": "a1e80f1dbd0fc23153e396c3b1a373dd",
+    "titulo": "Omoda Jaecoo amplia centro de distribuição de peças em SP",
+    "link": "https://automotivebusiness.com.br/aftermarket/omoda-jaecoo-amplia-centro-de-distribuicao-de-pecas-em-sp",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T22:06:45.765750"
+  },
+  {
+    "id": "f4eb8a09adcf9d9da7c074d492ae35f3",
+    "titulo": "Vendas de implementos rodoviários caem 3% até novembro",
+    "link": "https://automotivebusiness.com.br/mercado/vendas-de-implementos-rodoviarios-caem-3-ate-novembro",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T22:06:45.765765"
+  },
+  {
+    "id": "4fe67e77cdf09925a1272a9239cd16ea",
+    "titulo": "logísticaOmoda Jaecoo amplia centro de distribuição de peças em SP04/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/omoda-jaecoo-amplia-centro-de-distribuicao-de-pecas-em-sp",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T22:06:45.765771"
+  },
+  {
+    "id": "8699ceb00dfd10fb4fa367c9fe47226c",
+    "titulo": "logísticaOmoda Jaecoo amplia centro de distribuição de peças em SP04 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/omoda-jaecoo-amplia-centro-de-distribuicao-de-pecas-em-sp",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T22:06:45.765773"
+  },
+  {
+    "id": "a639a29b43cb6e57521ab66e358a5cfa",
+    "titulo": "BalançoVendas de implementos rodoviários caem 3% até novembro04 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/vendas-de-implementos-rodoviarios-caem-3-ate-novembro",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T22:06:45.765778"
+  },
+  {
+    "id": "c9e22fd20e6ee39636b5f1e9bd3b8800",
+    "titulo": "liderançasFabiano Todeschini assume como diretor de rede da Volvo Caminhões04 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/fabiano-todeschini-assume-como-diretor-de-rede-da-volvo-caminhoes",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-04T22:06:45.765781"
+  },
+  {
+    "id": "1c0d91fe5b55bb0ebed7367750c0200c",
+    "titulo": "Omoda Jaecoo oferece garantia maior e estrutura pós-venda para atender frota crescente",
+    "link": "https://www.autodata.com.br/noticias/2026/12/04/omoda-jaecoo-oferece-garantia-maior-e-estrutura-pos-venda-para-atender-frota-crescente/142068/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-04T22:06:46.891543"
+  },
+  {
+    "id": "2b624f292f2354d711b489cc6701bb10",
+    "titulo": "Entrevista: “O principal ativo do pneu de pesados é a carcaça”, afirma especialista da Dunlop",
+    "link": "https://frotanews.com.br/entrevista-dunlop-carcaca-recapagem-custo-frotas/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-04T22:06:47.129331"
+  },
+  {
     "id": "8f86f5d06a19e18eadec9aa3ea8434aa",
     "titulo": "Fabiano Todeschini assume como diretor de rede da Volvo Caminhões",
     "link": "https://automotivebusiness.com.br/carreira/fabiano-todeschini-assume-como-diretor-de-rede-da-volvo-caminhoes",
@@ -6942,61 +6998,5 @@
     "link": "https://frotanews.com.br/transportadoras-eucatur/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-08T17:57:51.104098"
-  },
-  {
-    "id": "897603d0a1470ef4d4524034d3620de3",
-    "titulo": "Mercedes-Benz lança nova linha de caminhões elétricos pesados",
-    "link": "https://automotivebusiness.com.br/lancamentos/mercedes-lanca-caminhoes-eletricos-pesados",
-    "fonte": "Automotive Business",
-    "data_coleta": "2026-06-08T14:35:52.115440"
-  },
-  {
-    "id": "25519ffd06521450c31e99120b162967",
-    "titulo": "Projeto SADA–Gasmig inaugura novo modelo de descarbonização no transporte pesado",
-    "link": "https://frotanews.com.br/frota-sustentavel-sada-gasmig/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-08T10:05:27.202701"
-  },
-  {
-    "id": "4590b01e6c373d97db4b0d385abd8d77",
-    "titulo": "Treinamentos em app reduziu 16% dos sinistros da Ghelere mesmo enquanto frota cresceu 34,8%",
-    "link": "https://frotanews.com.br/transportadoras-ghelere/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-07T11:11:12.185934"
-  },
-  {
-    "id": "a72318dc648ba4bc022cfcf73696d786",
-    "titulo": "5.Financiamento do BNDES passa a incluir caminhões fabricados desde 2012",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/financiamento-do-bndes-passa-a-incluir-caminhoes-fabricados-desde-2012/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-06T22:37:32.782994"
-  },
-  {
-    "id": "6439bce6b0649e0b1666194434b712d4",
-    "titulo": "Análise de Mercado &#8211; O raio-X dos 45 caminhões mais vendidos até maio de 2026",
-    "link": "https://frotanews.com.br/caminhoes-mais-vendidos-2026/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-06T16:10:11.823227"
-  },
-  {
-    "id": "2cf7f8e5156c9313002e252c48da8389",
-    "titulo": "São Martinho investe R$ 250 milhões e ativa frota de 10 caminhões pesados a biometano na Transvale",
-    "link": "https://frotanews.com.br/sao-martinho-etanol-biometano/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-04T21:44:26.494152"
-  },
-  {
-    "id": "69922f1f271ea3d0b76d195f532b4e4b",
-    "titulo": "2.Saúde mental dos caminhoneiros será de responsabilidade das transportadoras",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/saude-mental-dos-caminhoneiros-sera-de-responsabilidade-das-transportadoras/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-04T21:44:28.189991"
-  },
-  {
-    "id": "1dd898c09a4202db9a725d842a4cdc80",
-    "titulo": "3.Veja os caminhões 4x2 para bitrem de 6 eixos disponíveis no Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/veja-os-caminhoes-4x2-para-bitrem-de-6-eixos-disponiveis-no-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-04T17:29:25.231007"
   }
 ]
