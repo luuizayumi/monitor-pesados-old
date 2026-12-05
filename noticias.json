@@ -1,5 +1,12 @@
 [
   {
+    "id": "f3de43b3552a0787b7b51df7a46816d8",
+    "titulo": "BYD quer fabricar caminhões no Brasil e estuda local; entenda",
+    "link": "https://www.estadao.com.br/jornal-do-carro/byd-quer-fabricar-caminhoes-no-brasil-e-estuda-local-entenda/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-05T13:05:02.892211"
+  },
+  {
     "id": "a1e80f1dbd0fc23153e396c3b1a373dd",
     "titulo": "Omoda Jaecoo amplia centro de distribuição de peças em SP",
     "link": "https://automotivebusiness.com.br/aftermarket/omoda-jaecoo-amplia-centro-de-distribuicao-de-pecas-em-sp",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/clientes-volvo-agora-vao-pagar-recarga-em-carregadores-da-marca-entenda/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-08T22:12:10.912275"
-  },
-  {
-    "id": "7f34ab0cb96bc252c20e9fe999e0f4b9",
-    "titulo": "Novos ônibus Volvo 6&#215;2 de 15 m da Eucatur prometem mais lucro e menor custo por assento",
-    "link": "https://frotanews.com.br/transportadoras-eucatur/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-08T17:57:51.104098"
   }
 ]
