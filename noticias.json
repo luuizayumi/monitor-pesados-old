@@ -1,5 +1,19 @@
 [
   {
+    "id": "1db50d3fa61be8d200b35d15d9eb538d",
+    "titulo": "VWCO amplia liderança entre caminhões no Brasil no acumulado de 2026",
+    "link": "https://frotanews.com.br/caminhoes-mais-vendidos-mercado-2026/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-05T21:25:20.513955"
+  },
+  {
+    "id": "0e114eeabbbf30c44179de66b152ad95",
+    "titulo": "Volare apresenta Attack 8 Furgão para transporte de equipe e carga",
+    "link": "https://frotanews.com.br/volare-attack-8-furgao-transporte-equipes-equipamentos/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-05T21:25:20.513977"
+  },
+  {
     "id": "f3de43b3552a0787b7b51df7a46816d8",
     "titulo": "BYD quer fabricar caminhões no Brasil e estuda local; entenda",
     "link": "https://www.estadao.com.br/jornal-do-carro/byd-quer-fabricar-caminhoes-no-brasil-e-estuda-local-entenda/",
@@ -6984,19 +6998,5 @@
     "link": "https://www.autodata.com.br/news/2026/03/11/caio-entrega-95-onibus-eletricos-para-o-transporte-publico-de-sao-paulo/100706/",
     "fonte": "AutoData",
     "data_coleta": "2026-06-08T23:47:42.237178"
-  },
-  {
-    "id": "fcd14e2b118fd48e54f0e64fe9107a45",
-    "titulo": "2.Clientes Volvo agora vão pagar recarga em carregadores da marca; entenda",
-    "link": "https://www.estadao.com.br/jornal-do-carro/clientes-volvo-agora-vao-pagar-recarga-em-carregadores-da-marca-entenda/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-08T23:47:43.392654"
-  },
-  {
-    "id": "c1e210271226ad44314a40acb431f274",
-    "titulo": "5.Clientes Volvo agora vão pagar recarga em carregadores da marca; entenda",
-    "link": "https://www.estadao.com.br/jornal-do-carro/clientes-volvo-agora-vao-pagar-recarga-em-carregadores-da-marca-entenda/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-08T22:12:10.912275"
   }
 ]
