@@ -1,5 +1,19 @@
 [
   {
+    "id": "5944257836163acaa489642b765770c0",
+    "titulo": "Mais de 1/3 dos caminhoneiros dirigem 10 horas por dia e relatam sinais de depressãoLevantamento do Instituto Motiva aponta que 57% dos entrevistados passam até 15 dias longe da família; categoria também enfrenta dificuldade de renovação",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mais-de-13-dos-caminhoneiros-dirigem-10-horas-por-dia-e-relatam-sinais-de-depressao/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-06T20:05:41.423131"
+  },
+  {
+    "id": "ff4286e012657ac36195aeb3088b420c",
+    "titulo": "Caminhoneiro ganha Scania V8 de mais de R$ 1 milhão dos patrões após 14 anos de trabalho",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-scania-v8-de-mais-de-r-1-milhao-dos-patroes-apos-14-anos-de-trabalho/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-06T20:05:41.423145"
+  },
+  {
     "id": "422d822f83272ff4c1fed625c8f8155f",
     "titulo": "1.Caminhoneiro ganha Scania V8 de mais de R$ 1 milhão dos patrões após 14 anos de trabalho",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-scania-v8-de-mais-de-r-1-milhao-dos-patroes-apos-14-anos-de-trabalho/",
@@ -6984,19 +6998,5 @@
     "link": "https://www.autodata.com.br/noticias/2026/06/08/vw-caminhoes-e-onibus-preve-fim-dos-recursos-do-move-brasil-2-ate-agosto/105667/",
     "fonte": "AutoData",
     "data_coleta": "2026-06-09T03:56:18.278629"
-  },
-  {
-    "id": "e20f04c393a646ce8e2d36ec38e094bf",
-    "titulo": "3.Clientes Volvo agora vão pagar recarga em carregadores da marca; entenda",
-    "link": "https://www.estadao.com.br/jornal-do-carro/clientes-volvo-agora-vao-pagar-recarga-em-carregadores-da-marca-entenda/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-09T03:56:19.191909"
-  },
-  {
-    "id": "51b9931ae7cd794f0248563e41559a6b",
-    "titulo": "Jac Caminhões busca concessionários para sua operação brasileira",
-    "link": "https://www.autodata.com.br/noticias/2025/08/25/jac-caminhoes-busca-concessionarios-para-sua-operacao-brasileira/93001/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-08T23:47:42.237163"
   }
 ]
