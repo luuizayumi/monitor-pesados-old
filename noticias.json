@@ -1,5 +1,12 @@
 [
   {
+    "id": "422d822f83272ff4c1fed625c8f8155f",
+    "titulo": "1.Caminhoneiro ganha Scania V8 de mais de R$ 1 milhão dos patrões após 14 anos de trabalho",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-scania-v8-de-mais-de-r-1-milhao-dos-patroes-apos-14-anos-de-trabalho/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-06T11:34:28.508312"
+  },
+  {
     "id": "1db50d3fa61be8d200b35d15d9eb538d",
     "titulo": "VWCO amplia liderança entre caminhões no Brasil no acumulado de 2026",
     "link": "https://frotanews.com.br/caminhoes-mais-vendidos-mercado-2026/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.autodata.com.br/noticias/2025/08/25/jac-caminhoes-busca-concessionarios-para-sua-operacao-brasileira/93001/",
     "fonte": "AutoData",
     "data_coleta": "2026-06-08T23:47:42.237163"
-  },
-  {
-    "id": "f3cb50a3d96a1173ba94c9deb672bc36",
-    "titulo": "Caio entrega 95 ônibus elétricos para o transporte público de São Paulo",
-    "link": "https://www.autodata.com.br/news/2026/03/11/caio-entrega-95-onibus-eletricos-para-o-transporte-publico-de-sao-paulo/100706/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-08T23:47:42.237178"
   }
 ]
