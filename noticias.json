@@ -1,5 +1,12 @@
 [
   {
+    "id": "0c98f7ab79ab8d4f9233f1d514ed20bd",
+    "titulo": "4.Mais de 1/3 dos caminhoneiros dirigem 10 horas por dia e relatam sinais de depressão",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mais-de-13-dos-caminhoneiros-dirigem-10-horas-por-dia-e-relatam-sinais-de-depressao/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-07T11:22:30.907209"
+  },
+  {
     "id": "5944257836163acaa489642b765770c0",
     "titulo": "Mais de 1/3 dos caminhoneiros dirigem 10 horas por dia e relatam sinais de depressãoLevantamento do Instituto Motiva aponta que 57% dos entrevistados passam até 15 dias longe da família; categoria também enfrenta dificuldade de renovação",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mais-de-13-dos-caminhoneiros-dirigem-10-horas-por-dia-e-relatam-sinais-de-depressao/",
@@ -6991,12 +6998,5 @@
     "link": "https://automotivebusiness.com.br/montadoras/animada-com-move-brasil-volkswagen-caminhoes-projeta-venda-de-mil-onibus",
     "fonte": "Automotive Business",
     "data_coleta": "2026-06-09T03:56:17.287459"
-  },
-  {
-    "id": "201e204301ec7b763e5e7651387b16fb",
-    "titulo": "VW Caminhões e Ônibus prevê fim dos recursos do Move Brasil 2 até agosto",
-    "link": "https://www.autodata.com.br/noticias/2026/06/08/vw-caminhoes-e-onibus-preve-fim-dos-recursos-do-move-brasil-2-ate-agosto/105667/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-09T03:56:18.278629"
   }
 ]
