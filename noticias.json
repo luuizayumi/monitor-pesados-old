@@ -1,5 +1,26 @@
 [
   {
+    "id": "5f3b9628891f856da099e877c6c45b82",
+    "titulo": "América Latina e China elegem um Scania como o Caminhão de 2027",
+    "link": "https://www.autodata.com.br/mobility/2026/12/08/america-latina-e-china-elegem-um-scania-como-o-caminhao-de-2027/142132/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-08T23:19:22.410785"
+  },
+  {
+    "id": "090fd9c53fcef3a86bb1bce531b86a28",
+    "titulo": "Caminhão está gastando mais diesel? Combustível de má qualidade pode ser a causa",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-esta-gastando-mais-diesel-combustivel-de-ma-qualidade-pode-ser-a-causa/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-08T23:19:23.391893"
+  },
+  {
+    "id": "29c6410ac9965273f19846eb863b3756",
+    "titulo": "3.Caminhões passam por “transplante de coração” para não precisar mais de diesel",
+    "link": "https://www.estadao.com.br/jornal-do-carro/caminhoes-passam-por-transplante-de-coracao-para-nao-precisar-mais-de-diesel/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-08T23:19:23.391910"
+  },
+  {
     "id": "de4674e2255f36a25427766504bfc9a2",
     "titulo": "SELFN 2026 reúne especialistas para debater descarbonização e formação profissional na logística",
     "link": "https://frotanews.com.br/seminario-selfn-2026-descarbonizacao-transporte/",
@@ -6977,26 +6998,5 @@
     "link": "https://www.autodata.com.br/mobility/2026/06/11/em-clima-de-copa-andamos-no-onibus-que-transportou-a-selecao-brasileira-de-futebol-masculino/105964/",
     "fonte": "AutoData",
     "data_coleta": "2026-06-11T20:27:07.336581"
-  },
-  {
-    "id": "6898574b38cd7ffaa11e69ae18c10017",
-    "titulo": "Mercedes-Benz inaugura fábrica de caminhões e ônibus na Argentina",
-    "link": "https://www.autodata.com.br/noticias/2026/05/08/mercedes-benz-inaugura-fabrica-de-caminhoes-e-onibus-na-argentina/103262/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-11T20:27:07.336606"
-  },
-  {
-    "id": "168ecbbf7ed3d24aacd8528309f5159d",
-    "titulo": "Amazon ultrapassa 50 mil vans elétricas no mundo e acelera expansão logística no Brasil em 2026",
-    "link": "https://frotanews.com.br/amazon-brasil-expande-entregas-com-veiculos-eletricos/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-11T20:27:07.890717"
-  },
-  {
-    "id": "dfeedde73951cfc425bd6402add4e0eb",
-    "titulo": "2.VWCO entregará 100 caminhões elétricos à Ambev",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/vwco-100-caminhoes-eletricos/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-11T05:10:53.004072"
   }
 ]
