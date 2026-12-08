@@ -1,5 +1,19 @@
 [
   {
+    "id": "2d103b4c21372d1c218d2b89b033c644",
+    "titulo": "ZF vê oportunidade na frota envelhecida e acredita em retomada em pesados a partir de 2027",
+    "link": "https://www.autodata.com.br/noticias/2026/12/07/zf-ve-oportunidade-na-frota-envelhecida-e-acredita-em-retomada-em-pesados-a-partir-de-2027/142155/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-08T00:41:51.121539"
+  },
+  {
+    "id": "fa0ebdb46647b523938ead55ad60caab",
+    "titulo": "Mais de 1/3 dos caminhoneiros dirigem 10 horas por dia e relatam sinais de depressão",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mais-de-13-dos-caminhoneiros-dirigem-10-horas-por-dia-e-relatam-sinais-de-depressao/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-08T00:41:52.796660"
+  },
+  {
     "id": "0c98f7ab79ab8d4f9233f1d514ed20bd",
     "titulo": "4.Mais de 1/3 dos caminhoneiros dirigem 10 horas por dia e relatam sinais de depressão",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mais-de-13-dos-caminhoneiros-dirigem-10-horas-por-dia-e-relatam-sinais-de-depressao/",
@@ -6984,19 +6998,5 @@
     "link": "https://frotanews.com.br/ultimas-noticias-vwco-2026/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-09T11:25:07.530728"
-  },
-  {
-    "id": "93d5fe39ae1967efacef8f1f35063e7b",
-    "titulo": "DAF Caminhões Brasil anuncia Carlos Eduardo Fraga como novo Diretor de Vendas",
-    "link": "https://frotanews.com.br/ultimas-noticias-daf/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-09T07:56:31.320369"
-  },
-  {
-    "id": "2d46c366dfc94db36f3f0845c114affe",
-    "titulo": "Animada com Move Brasil, Volkswagen Caminhões projeta venda de mil ônibus",
-    "link": "https://automotivebusiness.com.br/montadoras/animada-com-move-brasil-volkswagen-caminhoes-projeta-venda-de-mil-onibus",
-    "fonte": "Automotive Business",
-    "data_coleta": "2026-06-09T03:56:17.287459"
   }
 ]
