@@ -1,5 +1,19 @@
 [
   {
+    "id": "97e50ae372de86f515c3bcbe105d4741",
+    "titulo": "Caminhões podem usar a faixa da esquerda? Veja quando é permitido e quando dá multaPolícia Rodoviária Federal registrou 400 autuações em um mês na BR-277, no Paraná; em São Paulo, câmeras com inteligência artificial reforçam a fiscalização",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-podem-usar-a-faixa-da-esquerda-veja-quando-e-permitido-e-quando-da-multa/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-10T11:28:11.785781"
+  },
+  {
+    "id": "24327719db08c029e833e3401be26b97",
+    "titulo": "Frete mais caro? Fim da escala 6x1 pode elevar em até 18% o gasto das transportadoras",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/frete-mais-caro-fim-da-escala-6x1-pode-elevar-em-ate-18-o-gasto-das-transportadoras/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-10T11:28:11.785797"
+  },
+  {
     "id": "c158af02d385e447799dcd0e4de5f206",
     "titulo": "Volvo vendeu 80 caminhões FH movidos a biodiesel",
     "link": "https://automotivebusiness.com.br/negocios/volvo-vendeu-80-caminhoes-fh-movidos-a-biodiesel",
@@ -6984,19 +6998,5 @@
     "link": "https://frotanews.com.br/acidente-helicopteros/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-14T22:43:30.368692"
-  },
-  {
-    "id": "f0535e96b7fd379ca736fadff5334dff",
-    "titulo": "3.Caminhão elétrico vai para o Guinness após rodar 817 km com uma carga",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-eletrico-vai-para-o-guinness-apos-rodar-817-km-com-uma-carga/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-14T10:27:26.900010"
-  },
-  {
-    "id": "0619f8ca0afcd8fcb76d4f6875a1104a",
-    "titulo": "Financiamento do BNDES passa a incluir caminhões fabricados desde 2012",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/financiamento-do-bndes-passa-a-incluir-caminhoes-fabricados-desde-2012/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-13T16:57:14.523675"
   }
 ]
