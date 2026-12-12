@@ -1,5 +1,12 @@
 [
   {
+    "id": "e3fc19e28af31103f980581d86c5dbda",
+    "titulo": "5.Caminhoneiro ganha Scania V8 de mais de R$ 1 milhão dos patrões após 14 anos de trabalho",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-scania-v8-de-mais-de-r-1-milhao-dos-patroes-apos-14-anos-de-trabalho/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-12T11:45:05.417474"
+  },
+  {
     "id": "aea3f9ccd67fb44076899c5d6e9efac8",
     "titulo": "BAIC anuncia seus executivos para vendas, pós-vendas e logística",
     "link": "https://www.autodata.com.br/noticias/2026/12/11/baic-anuncia-novos-executivos-para-vendas-pos-vendas-e-logistica/142657/",
@@ -6991,12 +6998,5 @@
     "link": "https://frotanews.com.br/www-scania-primeiro-caminhao-hibrido/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-16T08:28:40.063463"
-  },
-  {
-    "id": "6eecb0cf67ac01be41f06d771c72ed4c",
-    "titulo": "2.Caminhão russo Valdai 45 é &#x27;a cara&#x27; do Mercedes-Benz Actros",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-russo-valdai-45-e-a-cara-do-mercedes-benz-actros/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-16T02:09:11.954334"
   }
 ]
