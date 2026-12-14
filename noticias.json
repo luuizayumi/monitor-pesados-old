@@ -1,5 +1,12 @@
 [
   {
+    "id": "7327f20a74df67d9d856afb70d973806",
+    "titulo": "3.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
+    "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-14T08:41:25.920194"
+  },
+  {
     "id": "e3fc19e28af31103f980581d86c5dbda",
     "titulo": "5.Caminhoneiro ganha Scania V8 de mais de R$ 1 milhão dos patrões após 14 anos de trabalho",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-scania-v8-de-mais-de-r-1-milhao-dos-patroes-apos-14-anos-de-trabalho/",
@@ -6991,12 +6998,5 @@
     "link": "https://abve.org.br/tcharge-apresenta-tecnologia-que-otimiza-infraestrutura-de-recarga-de-veiculos-eletricos/",
     "fonte": "ABVE",
     "data_coleta": "2026-06-16T23:06:42.733109"
-  },
-  {
-    "id": "fd053774ff0c8c061dafbcc25f690363",
-    "titulo": "Scania entrega primeiro caminhão híbrido elétrico-diesel militar, e lança cabine blindada",
-    "link": "https://frotanews.com.br/www-scania-primeiro-caminhao-hibrido/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-16T08:28:40.063463"
   }
 ]
