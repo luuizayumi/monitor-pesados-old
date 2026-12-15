@@ -1,5 +1,54 @@
 [
   {
+    "id": "1275fc0b255a55177946ea8197d8a467",
+    "titulo": "VW Caminhões e Ônibus busca ganhar participação em mercado ainda desaquecido",
+    "link": "https://www.autodata.com.br/noticias/2026/12/14/vw-caminhoes-e-onibus-busca-ganhar-participacao-em-mercado-ainda-desaquecido/142830/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-15T06:20:36.565898"
+  },
+  {
+    "id": "70d634d4923649c949b487f5a831816f",
+    "titulo": "Cooperativismo de crédito amplia presença no transporte de cargas",
+    "link": "https://frotanews.com.br/cooperativismo-de-credito-amplia-presenca-no-transporte-de-cargas/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-15T06:20:36.854128"
+  },
+  {
+    "id": "8196fcddf28d03bdf1aead689bb39741",
+    "titulo": "ABC Cargas vence Prêmio ANTT Destaques 2026 com projeto para transporte internacional",
+    "link": "https://frotanews.com.br/noticias-gato-preto-volvo-abc-cargas/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-15T06:20:36.854140"
+  },
+  {
+    "id": "431113ca291338a3717325e1bce997a1",
+    "titulo": "Uso de tags de pedágio cresce 123% com avanço do free flow, aponta CEO da MaxiFrota",
+    "link": "https://frotanews.com.br/numero-de-tags-de-pedagio-cresce-123-com-avanco-do-free-flow/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-15T06:20:36.854143"
+  },
+  {
+    "id": "da5eac87686464c79b1758ca40c412d3",
+    "titulo": "VWCO alerta para o avanço de caminhões chineses: ‘Precisamos estancar essa sangria’Executivo defende exigências de nacionalização, engenharia local e desenvolvimento de fornecedores para preservar a indústria brasileira",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/vwco-alerta-para-o-avanco-de-caminhoes-chineses-precisamos-estancar-essa-sangria/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-15T06:20:37.424264"
+  },
+  {
+    "id": "f72768e454142feb30592f85cff0b89e",
+    "titulo": "Caminhões podem usar a faixa da esquerda? Veja quando é permitido e quando dá multa",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-podem-usar-a-faixa-da-esquerda-veja-quando-e-permitido-e-quando-da-multa/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-15T06:20:37.424279"
+  },
+  {
+    "id": "23ff777f9e5a7753716b81c728fc8edc",
+    "titulo": "3.Caminhão elétrico roda 250 km de Santos a Paulínia com container de 27 t; veja o vídeo",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-eletrico-roda-250-km-com-container-de-27-t-de-santos-a-paulinia-veja-o-video/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-15T06:20:37.424283"
+  },
+  {
     "id": "7327f20a74df67d9d856afb70d973806",
     "titulo": "3.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
     "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
@@ -6949,54 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiros-podem-ficar-de-fora-da-pec-do-fim-da-escala-6x1/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-17T21:29:58.455666"
-  },
-  {
-    "id": "5902b43edeb95d33b352a135f515b5d6",
-    "titulo": "Banco Mercedes-Benz amplia condições de financiamento para caminhões, ônibus, Sprinter e automóveis",
-    "link": "https://www.autodata.com.br/mobility/2026/06/17/banco-mercedes-benz-amplia-condicoes-de-financiamento-para-caminhoes-onibus-sprinter-e-automoveis/106508/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-17T19:06:17.241690"
-  },
-  {
-    "id": "a1e7167eac754d90e38ed0c7704fe666",
-    "titulo": "5.Caminhões elétricos: veja os modelos à venda no Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-eletricos-veja-os-modelos-a-venda-no-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-17T19:06:18.974097"
-  },
-  {
-    "id": "5a10d41eb7fb28b4595a33c5f7a40c95",
-    "titulo": "Frota 162 lança Check-list de Veículos digital e amplia controle sobre riscos operacionais nas frotas",
-    "link": "https://frotanews.com.br/gestao-frota-162/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-17T16:24:15.271403"
-  },
-  {
-    "id": "6980ae79fed3168f038db4419a618f4f",
-    "titulo": "3.Transmissão ZF Traxon vai ser testada em novos ônibus no Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/transmissao-zf-traxon-vai-ser-testada-em-novos-onibus-no-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-17T16:24:15.698930"
-  },
-  {
-    "id": "88dde836e3a474fcf255d984d9ca25d1",
-    "titulo": "Mercedes-Benz Trucks apresenta números de economia com diesel em operações reais com caminhões elétricos",
-    "link": "https://frotanews.com.br/viabilidade-caminhoes-eletricos-operacoes-reais/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-17T12:20:41.364854"
-  },
-  {
-    "id": "23d032cdc1b4f9a53ea18a2f9f1d1b1e",
-    "titulo": "Move Brasil 2 dispara e já usa metade dos recursos para renovação de frotas",
-    "link": "https://frotanews.com.br/move-brasil/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-17T12:20:41.364866"
-  },
-  {
-    "id": "2550eac5550918cda2c46c5768b84ac6",
-    "titulo": "TCharge apresenta tecnologia que otimiza infraestrutura de recarga de veículos elétricos",
-    "link": "https://abve.org.br/tcharge-apresenta-tecnologia-que-otimiza-infraestrutura-de-recarga-de-veiculos-eletricos/",
-    "fonte": "ABVE",
-    "data_coleta": "2026-06-16T23:06:42.733109"
   }
 ]
