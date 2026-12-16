@@ -1,5 +1,54 @@
 [
   {
+    "id": "8a9ee2deb9de87a0de6051fc9f543a20",
+    "titulo": "Foton dobra capacidade de centro de distribuição em Itajaí",
+    "link": "https://automotivebusiness.com.br/fornecedores/foton-dobra-capacidade-de-centro-de-distribuicao-em-itajai",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-16T02:33:23.499326"
+  },
+  {
+    "id": "4c7e8bfa37fd731ef7243472e47dcf01",
+    "titulo": "BYD reestrutura sua logística de peças no Brasil",
+    "link": "https://automotivebusiness.com.br/montadoras/byd-reestrutura-sua-logistica-de-pecas-no-brasil",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-16T02:33:23.499340"
+  },
+  {
+    "id": "e171507765f67d5f4413c9eeaee04354",
+    "titulo": "autopeçasBYD reestrutura sua logística de peças no Brasil",
+    "link": "https://automotivebusiness.com.br/noticias/byd-reestrutura-sua-logistica-de-pecas-no-brasil",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-16T02:33:23.499343"
+  },
+  {
+    "id": "aea8400d69df74c0b1b9ef4e811e0cbd",
+    "titulo": "autopeçasFoton dobra capacidade de centro de distribuição em Itajaí15/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/foton-dobra-capacidade-de-centro-de-distribuicao-em-itajai",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-16T02:33:23.499346"
+  },
+  {
+    "id": "287fa58cde21a776ef6188421b76da3a",
+    "titulo": "autopeçasFoton dobra capacidade de centro de distribuição em Itajaí15 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/foton-dobra-capacidade-de-centro-de-distribuicao-em-itajai",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-16T02:33:23.499348"
+  },
+  {
+    "id": "e6fc243935a777565be7635f7b11791d",
+    "titulo": "BYD terá dois centros de distribuição em São Paulo",
+    "link": "https://www.autodata.com.br/noticias/2026/12/15/byd-tera-dois-centros-de-distribuicao-em-sao-paulo/142951/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-16T02:33:26.400142"
+  },
+  {
+    "id": "dfcbdac73f621589290f689164a8e340",
+    "titulo": "VW Caminhões e Ônibus prepara Constellation a gás e mira a distribuição de bebidas",
+    "link": "https://www.autodata.com.br/mobility/2026/12/15/vw-caminhoes-e-onibus-prepara-constellation-a-gas-e-mira-a-distribuicao-de-bebidas/142862/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-16T02:33:26.400158"
+  },
+  {
     "id": "1275fc0b255a55177946ea8197d8a467",
     "titulo": "VW Caminhões e Ônibus busca ganhar participação em mercado ainda desaquecido",
     "link": "https://www.autodata.com.br/noticias/2026/12/14/vw-caminhoes-e-onibus-busca-ganhar-participacao-em-mercado-ainda-desaquecido/142830/",
@@ -6949,54 +6998,5 @@
     "link": "https://frotanews.com.br/renovacao-da-frota-move-brasil/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-20T16:00:09.530598"
-  },
-  {
-    "id": "b9a495cf3f3a3cdb50f889e2ac093f5f",
-    "titulo": "Master Cargas fecha parceria com Renault Geely do Brasil e anuncia expansão em São José dos Pinhais",
-    "link": "https://frotanews.com.br/transportadoras-master-cargas-brasil/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-20T16:00:09.530615"
-  },
-  {
-    "id": "8e92230f3997ebf5aa9caddd1545a1b4",
-    "titulo": "2.MP do frete vira pacote para caminhoneiros; Câmara aprova piso salarial de R$ 5 mil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mp-do-frete-vira-pacote-para-caminhoneiros-camara-aprova-piso-salarial-de-r-5-mil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-20T14:26:22.179740"
-  },
-  {
-    "id": "f6640d1c18ce7ec11da4af69599020c7",
-    "titulo": "5.MP do frete vira pacote para caminhoneiros; Câmara aprova piso salarial de R$ 5 mil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/mp-do-frete-vira-pacote-para-caminhoneiros-camara-aprova-piso-salarial-de-r-5-mil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-19T23:02:01.439371"
-  },
-  {
-    "id": "5fa61e00e30874760a7046b7d0a563cc",
-    "titulo": "Volkswagen Caminhões e Ônibus amplia presença no Panamá com veículos para operações especiais",
-    "link": "https://frotanews.com.br/volkswagen-caminhoes-onibus-panama-operacoes-especiais/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-19T21:45:13.402613"
-  },
-  {
-    "id": "efea080a475d7c514584442a0cd4f47a",
-    "titulo": "Cofap reforça atuação no segmento pesado com novos amortecedores",
-    "link": "https://www.balcaoautomotivo.com/2026/06/19/cofap-reforca-atuacao-no-segmento-pesado-com-novos-amortecedores/",
-    "fonte": "Balcão Automotivo",
-    "data_coleta": "2026-06-19T15:49:19.854488"
-  },
-  {
-    "id": "1eaa4f2b841f85e979cca8d3f18cc443",
-    "titulo": "Presidente da FAW Trucks visita Volkswagen Caminhões para avançar produção no Brasil",
-    "link": "https://frotanews.com.br/faw-trucks-no-brasil/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-18T15:35:37.533578"
-  },
-  {
-    "id": "f1b691c4144b3a31f03e58e1cee470b5",
-    "titulo": "5.Caminhoneiros podem ficar de fora da PEC do fim da escala 6x1",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiros-podem-ficar-de-fora-da-pec-do-fim-da-escala-6x1/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-17T21:29:58.455666"
   }
 ]
