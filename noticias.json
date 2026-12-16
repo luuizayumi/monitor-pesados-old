@@ -1,5 +1,47 @@
 [
   {
+    "id": "d1d1367893b07aa60288344e4c14b1c0",
+    "titulo": "ônibus elétricosZhongtong expande atuação no Brasil e busca fábrica de R$ 100 milhões",
+    "link": "https://automotivebusiness.com.br/noticias/zhongtong-expande-atuacao-no-brasil-e-busca-fabrica-de-r-100-milhoes",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-16T22:17:04.944296"
+  },
+  {
+    "id": "d6ee2a82bed9b9f914523fb780314c0f",
+    "titulo": "Frota envelhecida e avanço de chineses impulsionam negócios da Mobensani",
+    "link": "https://www.autodata.com.br/noticias/2026/12/16/frota-envelhecida-e-avanco-de-chineses-impulsionam-negocios-da-mobensani/143032/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-16T22:17:06.424965"
+  },
+  {
+    "id": "87dba18ef875d7df2459afbe1c6f1106",
+    "titulo": "Sambaíba prepara garagem de alta tensão para ampliar frota de ônibus elétricos em São Paulo",
+    "link": "https://www.autodata.com.br/mobility/2026/12/16/sambaiba-prepara-garagem-de-alta-tensao-para-ampliar-frota-de-onibus-eletricos-em-sao-paulo/142537/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-16T22:17:06.424982"
+  },
+  {
+    "id": "297e97580d690b98529358c13f6e1bba",
+    "titulo": "VW Caminhões e Ônibus inicia teste com diesel renovável da Be8",
+    "link": "https://www.autodata.com.br/noticias/2026/12/16/vw-caminhoes-e-onibus-inicia-teste-com-diesel-renovavel-da-be8/143025/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-16T22:17:06.424992"
+  },
+  {
+    "id": "6de73471bd448bf6f496143b10b8f597",
+    "titulo": "Sulista amplia e renova frota com DAF e Volvo para atender contratos de 2027",
+    "link": "https://frotanews.com.br/sulista-investe-ampliacao-frota-2027/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-16T22:17:06.767525"
+  },
+  {
+    "id": "dbe5c2dde33d5059ed5dbf7ddb937dde",
+    "titulo": "1.BYD pega fogo durante recarga ultrarrápida; tecnologia já é utilizada no Brasil",
+    "link": "https://www.estadao.com.br/jornal-do-carro/marcas-e-estrategias/byd-pega-fogo-durante-recarga-ultrarrapida-tecnologia-ja-e-utilizada-no-brasil/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-16T22:17:07.588355"
+  },
+  {
     "id": "b895662c64ccf8f88e7de63ccab91e25",
     "titulo": "5 passos para construir uma logística capaz de reagir a desafios em tempo real",
     "link": "https://frotanews.com.br/logistica-reagir-desafios-tempo-real/",
@@ -6956,47 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/foton-lanca-caminhao-semileve-aumark-s-315-com-transmissao-automatizada-veja-o-preco/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-22T02:03:22.405480"
-  },
-  {
-    "id": "1d7ba7b403db20f92aee3830361a5b74",
-    "titulo": "Ônibus elétricos: São Paulo amplia maior frota sustentável do Brasil com 500 novos veículos",
-    "link": "https://frotanews.com.br/onibus-eletricos-eletra-sao-paulo/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-21T21:56:06.755440"
-  },
-  {
-    "id": "01934c8ea2cf4423e7fa641959d9ff57",
-    "titulo": "Cummins aposta no biometano para transporte pesado: X15N nos EUA, mas qual o caminho para o Brasil?",
-    "link": "https://frotanews.com.br/uso-do-gas-cummins-motor-x15n/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-21T21:56:06.755454"
-  },
-  {
-    "id": "7fe3375ac42fe96443809f704cfd635e",
-    "titulo": "5.Halloween: veja os cinco caminhões mais assustadores do cinema",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/halloween-conheca-os-cinco-caminhoes-mais-assustadores-do-cinema/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-21T18:06:46.079148"
-  },
-  {
-    "id": "9add3354d11ff51acda09fdb9a08c55d",
-    "titulo": "Frota Construção e Mineração",
-    "link": "https://frotanews.com.br/Categoria/noticias/mineracao/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-21T16:16:12.849939"
-  },
-  {
-    "id": "8517e53e5c76c076c6505a2434dc8bf4",
-    "titulo": "Sotreq lança WDS 2.0 para caminhão pipa e controle de poeira na mineração",
-    "link": "https://frotanews.com.br/sotreq-lanca-wds-2-0-para-controle-de-poeira-na-mineracao/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-21T16:16:12.849950"
-  },
-  {
-    "id": "eeb5be849d1d83a022f0692092b278ae",
-    "titulo": "5.Fábricas de caminhões no Brasil; veja onde ficam e quais modelos são produzidos",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/onde-ficam-as-fabricas-de-caminhoes-no-brasil-e-quais-modelos-sao-produzidos/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-21T00:12:35.502937"
   }
 ]
