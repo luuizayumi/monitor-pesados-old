@@ -1,5 +1,40 @@
 [
   {
+    "id": "be9cf44aa945ef95c42accaa6c163474",
+    "titulo": "Mercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar",
+    "link": "https://automotivebusiness.com.br/negocios/mercedes-benz-vende-20-vans-eletricas-para-medicar",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-17T23:48:45.784304"
+  },
+  {
+    "id": "44e5fa26f1efe165374b167fd274d6fa",
+    "titulo": "ambulânciasMercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar17/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-20-vans-eletricas-para-medicar",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-17T23:48:45.784333"
+  },
+  {
+    "id": "dfc69f32596902a434edcaf1fbd2b595",
+    "titulo": "ambulânciasMercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar17 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-20-vans-eletricas-para-medicar",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-17T23:48:45.784337"
+  },
+  {
+    "id": "26bf3bafae3caa8455fec895cfc7f4c5",
+    "titulo": "DAF apresenta Torre de Controle reduzir paradas de caminhões",
+    "link": "https://frotanews.com.br/daf-torre-de-controle-manutencao-caminhoes/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-17T23:48:47.581657"
+  },
+  {
+    "id": "1cace19f924991f72c2e8f2f504007a8",
+    "titulo": "São Paulo recebe 120 ônibus elétricos e frota chega a 2.219 unidades",
+    "link": "https://frotanews.com.br/sao-paulo-120-onibus-eletricos-frota/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-17T23:48:47.581675"
+  },
+  {
     "id": "912270fc5eee2fca1732d5691bcc7b48",
     "titulo": "3.BYD pega fogo durante recarga ultrarrápida; tecnologia já é utilizada no Brasil",
     "link": "https://www.estadao.com.br/jornal-do-carro/marcas-e-estrategias/byd-pega-fogo-durante-recarga-ultrarrapida-tecnologia-ja-e-utilizada-no-brasil/",
@@ -6963,40 +6998,5 @@
     "link": "https://abve.org.br/brasil-amplia-presenca-dos-onibus-eletricos-e-acelera-transicao-para-frotas-mais-limpa/",
     "fonte": "ABVE",
     "data_coleta": "2026-06-23T22:17:30.743549"
-  },
-  {
-    "id": "551fe52e8bef5526ed0c0479d3a83df4",
-    "titulo": "1.Caminhões a gás avançam no Brasil, mas ainda representam 0,1% da frota pesada",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-a-gas-avancam-no-brasil-mas-ainda-representam-01-da-frota-pesada/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-23T22:17:47.690141"
-  },
-  {
-    "id": "acdc5658a6c2fdb94e4403d9429a512e",
-    "titulo": "BNDES aprova R$ 340 milhões para ampliar frota de e-bikes da Tembici e reduzir custo para entregadores",
-    "link": "https://frotanews.com.br/e-bikes-para-entregadores-bndes-tembici-ifood/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-23T20:34:29.219648"
-  },
-  {
-    "id": "877b77902b44ed4b2e22dcde8953ffd8",
-    "titulo": "Mercedes-Benz amplia presença da eSprinter na frota elétrica da FedEx no Brasil",
-    "link": "https://frotanews.com.br/mercedes-benz-esprinter/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-23T18:21:46.281446"
-  },
-  {
-    "id": "88bde33f5c13487921406817fe5f689a",
-    "titulo": "Scania cria caminhão a biometano que desafia elétricos no transporte de bebidas",
-    "link": "https://www.autodata.com.br/mobility/2026/06/23/scania-cria-caminhao-a-biometano-que-desafia-eletricos-no-transporte-de-bebidas/106920/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-23T13:22:55.469450"
-  },
-  {
-    "id": "6b77737bc569b7f5f43f7e18fa8e2e87",
-    "titulo": "3.Caminhoneiros podem ficar de fora da PEC do fim da escala 6x1",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiros-podem-ficar-de-fora-da-pec-do-fim-da-escala-6x1/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-23T10:11:17.515824"
   }
 ]
