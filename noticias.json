@@ -1,5 +1,26 @@
 [
   {
+    "id": "3ec8393d8c56c79623b0c5445f972d8a",
+    "titulo": "Por que o Volvo FM 8&#215;2 eleva o padrão tecnológico dos caminhões bitrucks",
+    "link": "https://www.autodata.com.br/mobility/2026/12/17/por-que-o-volvo-fm-8x2-eleva-o-padrao-tecnologico-dos-caminhoes-bitrucks/142968/",
+    "fonte": "AutoData",
+    "data_coleta": "2026-12-17T15:58:44.455515"
+  },
+  {
+    "id": "98c78c2a2eccce9e77e40218ea64ef09",
+    "titulo": "Frota brasileira é mais nova que a de países europeus, mas caminhões de autônomos têm 24 anos",
+    "link": "https://frotanews.com.br/idade-media-frota-caminhoes-brasil-europa-autonomos/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-17T15:58:44.869199"
+  },
+  {
+    "id": "9add3354d11ff51acda09fdb9a08c55d",
+    "titulo": "Frota Construção e Mineração",
+    "link": "https://frotanews.com.br/Categoria/noticias/mineracao/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-17T15:58:44.869221"
+  },
+  {
     "id": "3f3197e43796faf0862e415e4fd0c35f",
     "titulo": "3.Dono de Volvo EX30 ganha ‘salário’ para compensar falta de recarga",
     "link": "https://www.estadao.com.br/jornal-do-carro/servicos-automotivos/dono-de-volvo-ex30-ganha-salario-para-compensar-falta-de-recarga/",
@@ -6977,26 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiros-autonomos-podem-ter-governo-como-cliente-entenda/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-22T23:23:14.239500"
-  },
-  {
-    "id": "3c68caf9d0684b0580b1d458b12f05df",
-    "titulo": "Prefeitura de São Paulo entrega quinhentos novos ônibus elétricos",
-    "link": "https://www.autodata.com.br/noticias/2026/06/22/prefeitura-de-sao-paulo-entrega-quinhentos-novos-onibus-eletricos/106897/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-22T21:32:39.596549"
-  },
-  {
-    "id": "34ae77672137e8d7a627eda902c6d33a",
-    "titulo": "Recarga rápida (DC) cresce 33% em três meses e puxa a expansão da rede",
-    "link": "https://abve.org.br/recarga-rapida-dc-cresce-33-em-tres-meses-e-puxa-a-expansao-da-rede/",
-    "fonte": "ABVE",
-    "data_coleta": "2026-06-22T18:49:43.009111"
-  },
-  {
-    "id": "e4f181c395d333c48c2c3c48c517bb8a",
-    "titulo": "Turnê da FAW Trucks pela América Latina gerou vendas de 1.640 caminhões para países vizinhos do Brasil",
-    "link": "https://frotanews.com.br/faw-trucks-expansao-america-latina-1640-caminhoes/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-22T14:45:13.865719"
   }
 ]
