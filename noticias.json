@@ -1,5 +1,12 @@
 [
   {
+    "id": "3f3197e43796faf0862e415e4fd0c35f",
+    "titulo": "3.Dono de Volvo EX30 ganha ‘salário’ para compensar falta de recarga",
+    "link": "https://www.estadao.com.br/jornal-do-carro/servicos-automotivos/dono-de-volvo-ex30-ganha-salario-para-compensar-falta-de-recarga/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-17T09:26:01.140665"
+  },
+  {
     "id": "8ea7625e95a8b14fbea91c08446d549f",
     "titulo": "5.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
     "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
@@ -6991,12 +6998,5 @@
     "link": "https://frotanews.com.br/faw-trucks-expansao-america-latina-1640-caminhoes/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-22T14:45:13.865719"
-  },
-  {
-    "id": "4b17344fec63875fb100992581e10d70",
-    "titulo": "Segundo semestre traz perspectiva mais positiva para mercado de caminhões",
-    "link": "https://www.balcaoautomotivo.com/2026/06/22/segundo-semestre-traz-perspectiva-mais-positiva-para-mercado-de-caminhoes/",
-    "fonte": "Balcão Automotivo",
-    "data_coleta": "2026-06-22T08:39:28.308492"
   }
 ]
