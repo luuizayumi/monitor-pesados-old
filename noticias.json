@@ -1,5 +1,54 @@
 [
   {
+    "id": "0bba13a5e6e31a91b209da2930e615c9",
+    "titulo": "VWCO testa diesel renovável em caminhões e ônibus",
+    "link": "https://automotivebusiness.com.br/negocios/vwco-testa-diesel-renovavel-em-caminhoes-e-onibus",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-18T16:43:04.383907"
+  },
+  {
+    "id": "2fd505e1f93d91257d3a934a9798a56c",
+    "titulo": "GreenV entra na aliança da 99 e participa de projeto com 242 pontos de recarga",
+    "link": "https://automotivebusiness.com.br/mobilidade/greenv-entra-na-alianca-da-99-e-participa-de-projeto-com-242-pontos-de-recarga",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-18T16:43:04.383918"
+  },
+  {
+    "id": "b40591ca0c7a22210217901866c2453b",
+    "titulo": "BiocombustíveisVWCO testa diesel renovável em caminhões e ônibus18/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/vwco-testa-diesel-renovavel-em-caminhoes-e-onibus",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-18T16:43:04.383929"
+  },
+  {
+    "id": "3b4e9edb085e87603e7876d80f7ee820",
+    "titulo": "infraestruturaGreenV entra na aliança da 99 e participa de projeto com 242 pontos de recarga18/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/greenv-entra-na-alianca-da-99-e-participa-de-projeto-com-242-pontos-de-recarga",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-18T16:43:04.383933"
+  },
+  {
+    "id": "ab86201f44c8253a50364c604e6c56c9",
+    "titulo": "BiocombustíveisVWCO testa diesel renovável em caminhões e ônibus18 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/vwco-testa-diesel-renovavel-em-caminhoes-e-onibus",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-18T16:43:04.383936"
+  },
+  {
+    "id": "44098aee648549356348b05d3d5eef56",
+    "titulo": "entregasMercedes-Benz vende 30 unidades da eSprinter à Braspress18 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-30-unidades-da-esprinter-a-braspress",
+    "fonte": "Automotive Business",
+    "data_coleta": "2026-12-18T16:43:04.383939"
+  },
+  {
+    "id": "984c370250564e4b9bb58888c004e6e9",
+    "titulo": "DAF apresenta Torre de Controle para reduzir paradas de caminhões",
+    "link": "https://frotanews.com.br/daf-torre-de-controle-manutencao-caminhoes/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-18T16:43:05.969980"
+  },
+  {
     "id": "dcb947305c6fd8f356ec217f26f86e3e",
     "titulo": "5.BYD pega fogo durante recarga ultrarrápida; tecnologia já é utilizada no Brasil",
     "link": "https://www.estadao.com.br/jornal-do-carro/marcas-e-estrategias/byd-pega-fogo-durante-recarga-ultrarrapida-tecnologia-ja-e-utilizada-no-brasil/",
@@ -6949,54 +6998,5 @@
     "link": "https://frotanews.com.br/lixo-eletronico-no-brasil-logistica-reversa-abree/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-25T20:06:34.366623"
-  },
-  {
-    "id": "5e29ee478fd21e299f079064b7ece32f",
-    "titulo": "KS Kolbenschmidt lança novos kits de correntes de distribuição",
-    "link": "https://www.balcaoautomotivo.com/2026/06/25/ks-kolbenschmidt-lanca-novos-kits-de-correntes-de-distribuicao/",
-    "fonte": "Balcão Automotivo",
-    "data_coleta": "2026-06-25T20:06:36.411023"
-  },
-  {
-    "id": "710d66b61b98c8969e562c9dde4a89a8",
-    "titulo": "Caminhões a gás avançam no Brasil, mas ainda representam 0,1% da frota pesada",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-a-gas-avancam-no-brasil-mas-ainda-representam-01-da-frota-pesada/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-25T17:31:13.481499"
-  },
-  {
-    "id": "739c9e52a9ce92c5a43f0061284fbd7b",
-    "titulo": "Scania começa a fomentar mercado de caminhões a gás seminovos no Brasil",
-    "link": "https://www.autodata.com.br/mobility/2026/06/24/scania-comeca-a-fomentar-mercado-de-caminhoes-a-gas-seminovos-no-brasil/107054/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-24T20:00:10.480113"
-  },
-  {
-    "id": "961bc9b4e991854af0085afdcad7f122",
-    "titulo": "Guanabara e Luck Viagens avançam na renovação de frota no Nordeste",
-    "link": "https://frotanews.com.br/acao-fenatran-renovacao-de-frota-guanabara/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-24T20:00:10.950278"
-  },
-  {
-    "id": "feaa4f33c641a943a3f20133aa9e9398",
-    "titulo": "Farizon projeta salto na eletrificação da logística urbana brasileira nos próximos cinco anos",
-    "link": "https://frotanews.com.br/farizon-eletrificacao-da-logistica-urbana/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-24T13:25:13.459224"
-  },
-  {
-    "id": "ff7bb4d10bb99433bcdab140e24804f4",
-    "titulo": "2.Caminhões a gás avançam no Brasil, mas ainda representam 0,1% da frota pesada",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-a-gas-avancam-no-brasil-mas-ainda-representam-01-da-frota-pesada/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-24T10:54:54.124192"
-  },
-  {
-    "id": "f44e11892f2dcc47d31907051e7efef8",
-    "titulo": "4.Caminhões a gás avançam no Brasil, mas ainda representam 0,1% da frota pesada",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-a-gas-avancam-no-brasil-mas-ainda-representam-01-da-frota-pesada/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-23T23:36:37.748087"
   }
 ]
