@@ -1,5 +1,12 @@
 [
   {
+    "id": "dcb947305c6fd8f356ec217f26f86e3e",
+    "titulo": "5.BYD pega fogo durante recarga ultrarrápida; tecnologia já é utilizada no Brasil",
+    "link": "https://www.estadao.com.br/jornal-do-carro/marcas-e-estrategias/byd-pega-fogo-durante-recarga-ultrarrapida-tecnologia-ja-e-utilizada-no-brasil/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-18T10:59:53.726566"
+  },
+  {
     "id": "be9cf44aa945ef95c42accaa6c163474",
     "titulo": "Mercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar",
     "link": "https://automotivebusiness.com.br/negocios/mercedes-benz-vende-20-vans-eletricas-para-medicar",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-a-gas-avancam-no-brasil-mas-ainda-representam-01-da-frota-pesada/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-23T23:36:37.748087"
-  },
-  {
-    "id": "1193a2bb0ff2619a3a21b95ca01e07a3",
-    "titulo": "Brasil amplia presença dos ônibus elétricos e acelera transição para frotas mais limpa",
-    "link": "https://abve.org.br/brasil-amplia-presenca-dos-onibus-eletricos-e-acelera-transicao-para-frotas-mais-limpa/",
-    "fonte": "ABVE",
-    "data_coleta": "2026-06-23T22:17:30.743549"
   }
 ]
