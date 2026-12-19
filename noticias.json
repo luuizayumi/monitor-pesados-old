@@ -1,5 +1,19 @@
 [
   {
+    "id": "3cc670683f8397498bfa73daecf5ed69",
+    "titulo": "Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de sojaCaminhões Volvo FH 500 rodam com 100% de biodiesel, combustível sustentável que pode ser feito de gordura animal ou vegetal",
+    "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-19T11:42:31.353129"
+  },
+  {
+    "id": "dda0fb24463b488b5f1b95c7b69d6f4c",
+    "titulo": "VWCO alerta para o avanço de caminhões chineses: ‘Precisamos estancar essa sangria’",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/vwco-alerta-para-o-avanco-de-caminhoes-chineses-precisamos-estancar-essa-sangria/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-19T11:42:31.353147"
+  },
+  {
     "id": "7734fecb59f1517fb17f7f195c95b911",
     "titulo": "Por que renovar um caminhão ficou mais complicado em 2026",
     "link": "https://automotivebusiness.com.br/ab/renovacao-frotas-caminhoes-2026",
@@ -6984,19 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/tatra-mostra-caminhoes-que-serao-feitos-no-parana-e-confirma-estreia-no-brasil/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-28T13:56:42.803606"
-  },
-  {
-    "id": "94d4cf85955870da11802e212a986a7a",
-    "titulo": "Minas Gerais lança 2 guias para acelerar a descarbonização da logística e modernizar operações de transporte",
-    "link": "https://frotanews.com.br/descarbonizacao-da-logistica-minas-gerais-guias/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-26T21:48:19.994426"
-  },
-  {
-    "id": "5e1a56756f4ec5855e29b30f1d1361cb",
-    "titulo": "800+ caminhões elétricos pesados seguem para o exterior enquanto Sany avança no mercado brasileiro",
-    "link": "https://frotanews.com.br/caminhoes-eletricos-pesados-sany-recorde-exportacao/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-26T20:18:14.488223"
   }
 ]
