@@ -1,5 +1,12 @@
 [
   {
+    "id": "6d7124c5be0edb836501184c2e8ccd07",
+    "titulo": "1.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
+    "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-19T23:20:26.037291"
+  },
+  {
     "id": "e5a6ea343366500391a981384e83efba",
     "titulo": "2.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
     "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.autodata.com.br/noticias/2026/06/29/ever-express-usa-o-consorcio-para-fugir-dos-juros-na-compra-de-caminhoes/107248/",
     "fonte": "AutoData",
     "data_coleta": "2026-06-29T17:41:10.905554"
-  },
-  {
-    "id": "b39f747eca826ffccd8bf1fe246cb947",
-    "titulo": "TBForte incorpora 82 caminhões Volkswagen e amplia estratégia de eletrificação no transporte de valores",
-    "link": "https://frotanews.com.br/caminhoes-volkswagen-tbforte-eletrificacao/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-29T17:41:11.231664"
   }
 ]
