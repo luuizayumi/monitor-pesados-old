@@ -1,5 +1,12 @@
 [
   {
+    "id": "e5a6ea343366500391a981384e83efba",
+    "titulo": "2.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
+    "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-19T20:06:48.761866"
+  },
+  {
     "id": "3f317e8110170ce6f1e7b33e79568b54",
     "titulo": "Entrevista: Unidas Pesados aposta no crescimento da terceirização de frotas em 2027",
     "link": "https://frotanews.com.br/unidas-terceirizacao-frotas-pesadas-telemetria/",
@@ -6991,12 +6998,5 @@
     "link": "https://frotanews.com.br/caminhoes-volkswagen-tbforte-eletrificacao/",
     "fonte": "Frota News",
     "data_coleta": "2026-06-29T17:41:11.231664"
-  },
-  {
-    "id": "fe7f3301fb31ac75e2ea3f54d74c1fea",
-    "titulo": "Caminhões a gás: o fim da complexidade no pós-tratamento",
-    "link": "https://frotanews.com.br/pos-tratamento-simplificado-motores-a-gas/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-29T14:34:25.992893"
   }
 ]
