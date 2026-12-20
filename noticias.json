@@ -1,5 +1,12 @@
 [
   {
+    "id": "36a73001f59faa6b48a71d495724dafd",
+    "titulo": "3.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
+    "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-20T02:12:11.797393"
+  },
+  {
     "id": "6d7124c5be0edb836501184c2e8ccd07",
     "titulo": "1.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
     "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.autodata.com.br/noticias/2026/06/29/chinesa-sany-comeca-a-montar-caminhoes-em-campinas-ate-novembro/107211/",
     "fonte": "AutoData",
     "data_coleta": "2026-06-29T17:41:10.905538"
-  },
-  {
-    "id": "1bee6ef1add5d0d34c732ff33fb1089a",
-    "titulo": "Ever Express usa o consórcio para fugir dos juros na compra de caminhões",
-    "link": "https://www.autodata.com.br/noticias/2026/06/29/ever-express-usa-o-consorcio-para-fugir-dos-juros-na-compra-de-caminhoes/107248/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-29T17:41:10.905554"
   }
 ]
