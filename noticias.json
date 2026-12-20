@@ -1,5 +1,12 @@
 [
   {
+    "id": "00ddf8a87a2cc684d1d7cdf82588ef53",
+    "titulo": "5.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
+    "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-20T08:38:26.817370"
+  },
+  {
     "id": "36a73001f59faa6b48a71d495724dafd",
     "titulo": "3.Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de soja",
     "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/brasil-ainda-depende-dos-caminhoes-para-movimentar-quase-70-das-cargas/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-29T20:04:26.282165"
-  },
-  {
-    "id": "f2a65446c786db713a116f97a960650a",
-    "titulo": "Chinesa Sany montará caminhões na antiga Mercedes-Benz até o fim do ano",
-    "link": "https://www.autodata.com.br/noticias/2026/06/29/chinesa-sany-comeca-a-montar-caminhoes-em-campinas-ate-novembro/107211/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-06-29T17:41:10.905538"
   }
 ]
