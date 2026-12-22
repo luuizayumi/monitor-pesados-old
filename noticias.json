@@ -1,5 +1,26 @@
 [
   {
+    "id": "2d641fee7ad1db8e39bdcc78951fd4d9",
+    "titulo": "Empresa brasileira aposta em inteligência artificial para reduzir o número de caminhões vazios",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/empresa-brasileira-aposta-em-inteligencia-artificial-para-reduzir-o-numero-de-caminhoes-vazios/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-22T15:39:45.018097"
+  },
+  {
+    "id": "8d587eb060a43ed1a6ddb9b82218552d",
+    "titulo": "4.Sem precisar parar caminhões, nova balança identifica 3,2 mil irregularidades no Rodoanel",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/sem-precisar-parar-caminhoes-nova-balanca-identifica-32-mil-irregularidades-no-rodoanel/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-22T15:39:45.018116"
+  },
+  {
+    "id": "f1b691c4144b3a31f03e58e1cee470b5",
+    "titulo": "5.Caminhoneiros podem ficar de fora da PEC do fim da escala 6x1",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiros-podem-ficar-de-fora-da-pec-do-fim-da-escala-6x1/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-22T15:39:45.018120"
+  },
+  {
     "id": "c8b72be7d9f644231ec957b8da34a0a2",
     "titulo": "Empresa brasileira aposta em inteligência artificial para reduzir o número de caminhões vaziosSegunda aquisição da companhia em 2026 amplia atuação no transporte de cargas e reforça estratégia de uso de inteligência artificial nas operações logísticas",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/empresa-brasileira-aposta-em-inteligencia-artificial-para-reduzir-o-numero-de-caminhoes-vazios/",
@@ -6977,26 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/abastecer-caminhao-scania-s-770-v8-no-brasil-pode-custar-quase-quatro-salarios-minimos/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-06-30T19:20:05.857703"
-  },
-  {
-    "id": "7d214b59b79af470678c63f8df4e125a",
-    "titulo": "Lonas AF/730 ampliam vida útil do sistema de freio em veículos pesados",
-    "link": "https://www.balcaoautomotivo.com/2026/06/30/lonas-af-730-ampliam-vida-util-do-sistema-de-freio-em-veiculos-pesados/",
-    "fonte": "Balcão Automotivo",
-    "data_coleta": "2026-06-30T17:24:39.518451"
-  },
-  {
-    "id": "3418963632cc534bd347284a623c184e",
-    "titulo": "Dia do Caminhoneiro: tradição, fé e legislação explicam as três datas de celebrações",
-    "link": "https://frotanews.com.br/dia-do-caminhoneiro/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-06-30T12:29:21.151645"
-  },
-  {
-    "id": "4112286a94270145b3375fbf88ddf5a5",
-    "titulo": "4.Scania inaugura fábrica na China e lança linha de caminhões Next Era",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/scania-inaugura-fabrica-na-china-e-lanca-linha-de-caminhoes-next-era/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-30T12:29:22.021684"
   }
 ]
