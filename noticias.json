@@ -1,5 +1,12 @@
 [
   {
+    "id": "6cffa83da80745c8e6fe267f30623ced",
+    "titulo": "5 indicadores que todo gestor de frota própria deveria acompanhar",
+    "link": "https://frotanews.com.br/5-indicadores-que-todo-gestor-de-frota-propria/",
+    "fonte": "Frota News",
+    "data_coleta": "2026-12-23T16:23:40.749109"
+  },
+  {
     "id": "2d641fee7ad1db8e39bdcc78951fd4d9",
     "titulo": "Empresa brasileira aposta em inteligência artificial para reduzir o número de caminhões vazios",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/empresa-brasileira-aposta-em-inteligencia-artificial-para-reduzir-o-numero-de-caminhoes-vazios/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-07-01T08:59:13.682736"
-  },
-  {
-    "id": "67b8ce167f0063067e91453608a63262",
-    "titulo": "3.Abastecer caminhão Scania S 770 V8 no Brasil pode custar quase quatro salários mínimos",
-    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/abastecer-caminhao-scania-s-770-v8-no-brasil-pode-custar-quase-quatro-salarios-minimos/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-06-30T19:20:05.857703"
   }
 ]
