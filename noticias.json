@@ -1,5 +1,12 @@
 [
   {
+    "id": "f1c65ede04abe6e0278bac5d92725a56",
+    "titulo": "4.Veja quais são as cabines de caminhões mais luxuosas do mundo",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/veja-quais-sao-as-cabines-de-caminhoes-mais-luxuosas-do-mundo/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-24T21:09:30.798765"
+  },
+  {
     "id": "6cffa83da80745c8e6fe267f30623ced",
     "titulo": "5 indicadores que todo gestor de frota própria deveria acompanhar",
     "link": "https://frotanews.com.br/5-indicadores-que-todo-gestor-de-frota-propria/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-07-01T12:15:07.053538"
-  },
-  {
-    "id": "9e95ab8425229ba7ef2359622a660182",
-    "titulo": "2.Argentina zera carga tributária para exportar veículos; veja como isso afeta o Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-07-01T08:59:13.682736"
   }
 ]
