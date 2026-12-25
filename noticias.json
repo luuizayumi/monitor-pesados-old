@@ -1,5 +1,12 @@
 [
   {
+    "id": "e84ed6205e10b9f5fe64a4ed3f1ae81a",
+    "titulo": "4.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
+    "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-25T01:36:59.199341"
+  },
+  {
     "id": "f1c65ede04abe6e0278bac5d92725a56",
     "titulo": "4.Veja quais são as cabines de caminhões mais luxuosas do mundo",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/veja-quais-sao-as-cabines-de-caminhoes-mais-luxuosas-do-mundo/",
@@ -6991,12 +6998,5 @@
     "link": "https://frotanews.com.br/volare-fly-10-fretamento-panda-logistica-amplia-frota/",
     "fonte": "Frota News",
     "data_coleta": "2026-07-01T12:15:06.689424"
-  },
-  {
-    "id": "277b88c7eecfd4338002615fa3abc673",
-    "titulo": "1.Argentina zera carga tributária para exportar veículos; veja como isso afeta o Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-07-01T12:15:07.053538"
   }
 ]
