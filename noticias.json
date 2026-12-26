@@ -1,5 +1,12 @@
 [
   {
+    "id": "c03fb77d193b20817037d6da9b35f426",
+    "titulo": "1.Transportadoras que fraudam controle de jornada de caminhoneiros têm 56% mais acidentes, diz estudo",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/transportadoras-que-fraudam-controle-de-jornada-de-caminhoneiros-tem-56-mais-acidentes-diz-estudo/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-26T23:28:00.630354"
+  },
+  {
     "id": "65d7a1962a5758eca5c86793adb01f81",
     "titulo": "Caminhoneiro ganha R$ 500 mil em reality e compra Volvo FH para trabalhar por conta própria",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-r-500-mil-em-reality-e-compra-volvo-fh-para-trabalhar-por-conta-propria/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-07-01T21:07:45.563437"
-  },
-  {
-    "id": "78be2a85995a3000242e07170e99bd43",
-    "titulo": "Como a Inteligência Artificial vem transformando o setor de logística, por MXP Transportes",
-    "link": "https://frotanews.com.br/inteligencia-artificial-na-logistica-mxp-transportes/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-07-01T19:21:45.838499"
   }
 ]
