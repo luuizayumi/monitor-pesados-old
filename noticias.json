@@ -1,5 +1,33 @@
 [
   {
+    "id": "3d6507dfe417de051a5234de5d10fec7",
+    "titulo": "Scania antecipa caminhões elétricos na China e prevê que eles serão metade do mercado em 2027Montadora sueca prepara fabricação em Rugao enquanto caminhões a bateria ganham espaço no transporte pesado chinês",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/scania-antecipa-caminhoes-eletricos-na-china-e-preve-que-eles-serao-metade-do-mercado-em-2027/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-27T16:52:41.315002"
+  },
+  {
+    "id": "ff497aea1f8aebe6ba05641244206750",
+    "titulo": "Transportadoras que fraudam controle de jornada de caminhoneiros têm 56% mais acidentes, diz estudo",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/transportadoras-que-fraudam-controle-de-jornada-de-caminhoneiros-tem-56-mais-acidentes-diz-estudo/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-27T16:52:41.315018"
+  },
+  {
+    "id": "28c67aa2db3865214b836033dc4a8bdf",
+    "titulo": "2.Transportadoras que fraudam controle de jornada de caminhoneiros têm 56% mais acidentes, diz estudo",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/transportadoras-que-fraudam-controle-de-jornada-de-caminhoneiros-tem-56-mais-acidentes-diz-estudo/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-27T16:52:41.315022"
+  },
+  {
+    "id": "70c685f6bfa432c35d65ec5003f28706",
+    "titulo": "4.Scania antecipa caminhões elétricos na China e prevê que eles serão metade do mercado em 2027",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/scania-antecipa-caminhoes-eletricos-na-china-e-preve-que-eles-serao-metade-do-mercado-em-2027/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-27T16:52:41.315024"
+  },
+  {
     "id": "c03fb77d193b20817037d6da9b35f426",
     "titulo": "1.Transportadoras que fraudam controle de jornada de caminhoneiros têm 56% mais acidentes, diz estudo",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/transportadoras-que-fraudam-controle-de-jornada-de-caminhoneiros-tem-56-mais-acidentes-diz-estudo/",
@@ -6970,33 +6998,5 @@
     "link": "https://frotanews.com.br/restricoes-caminhoes-curitiba-impactos-frete-setcepar/",
     "fonte": "Frota News",
     "data_coleta": "2026-07-02T11:08:59.149867"
-  },
-  {
-    "id": "55f00531981143749abc5421608fdb52",
-    "titulo": "5.Argentina zera carga tributária para exportar veículos; veja como isso afeta o Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-07-02T00:12:33.527418"
-  },
-  {
-    "id": "6bbf9b1f90851900e9db4d0acce8c9e8",
-    "titulo": "Volvo entrega lote de caminhões FH B100 Flex para rodar com 100% de biodiesel",
-    "link": "https://www.autodata.com.br/noticias/2026/07/01/volvo-entrega-lote-de-caminhoes-fh-b100-flex-para-rodar-com-100-de-biodiesel/107641/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-07-01T21:07:43.950475"
-  },
-  {
-    "id": "d980dfae58f230b666803f3fb0147b33",
-    "titulo": "Como a tecnologia embarcada protege a frota de caminhões contra combustível de má qualidade",
-    "link": "https://frotanews.com.br/feira-dos-cegonheiros-tecnologia-embarcada/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-07-01T21:07:44.511858"
-  },
-  {
-    "id": "20f78aa16b970bd98e36a9661f619183",
-    "titulo": "3.Argentina zera carga tributária para exportar veículos; veja como isso afeta o Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-07-01T21:07:45.563437"
   }
 ]
