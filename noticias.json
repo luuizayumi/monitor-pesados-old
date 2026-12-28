@@ -1,5 +1,12 @@
 [
   {
+    "id": "3181d6eaaa311d3afc4c23938471efcb",
+    "titulo": "5.Como evitar problemas no eixo diferencial do caminhão",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/como-evitar-problemas-no-eixo-diferencial-do-caminhao/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-28T01:31:43.731837"
+  },
+  {
     "id": "b5d0c74bed51bb39b1673b846ff6448c",
     "titulo": "2.Scania antecipa caminhões elétricos na China e prevê que eles serão metade do mercado em 2027",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/scania-antecipa-caminhoes-eletricos-na-china-e-preve-que-eles-serao-metade-do-mercado-em-2027/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-07-02T15:41:45.281916"
-  },
-  {
-    "id": "9b7d7ac92b31c372cb98f23df6e9e730",
-    "titulo": "Logística ultraexpressa abre 173 mil vagas e acelera avanço da liderança feminina e Geração Z",
-    "link": "https://frotanews.com.br/logistica-ultraexpressa-abre-173-mil-vagas/",
-    "fonte": "Frota News",
-    "data_coleta": "2026-07-02T13:18:22.620300"
   }
 ]
