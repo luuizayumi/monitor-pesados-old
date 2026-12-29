@@ -1,5 +1,12 @@
 [
   {
+    "id": "c16be0bcda939eb3b371cfd98e62ef64",
+    "titulo": "5.Scania antecipa caminhões elétricos na China e prevê que eles serão metade do mercado em 2027",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/scania-antecipa-caminhoes-eletricos-na-china-e-preve-que-eles-serao-metade-do-mercado-em-2027/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-29T12:07:30.911363"
+  },
+  {
     "id": "3181d6eaaa311d3afc4c23938471efcb",
     "titulo": "5.Como evitar problemas no eixo diferencial do caminhão",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/como-evitar-problemas-no-eixo-diferencial-do-caminhao/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/brasil-ainda-depende-dos-caminhoes-para-movimentar-quase-70-das-cargas/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-07-02T19:36:28.394246"
-  },
-  {
-    "id": "b65dde929346344708b5ccd5f5c1c1f5",
-    "titulo": "4.Argentina zera carga tributária para exportar veículos; veja como isso afeta o Brasil",
-    "link": "https://www.estadao.com.br/jornal-do-carro/argentina-zera-carga-tributaria-para-exportar-veiculos-veja-como-isso-afeta-o-brasil/",
-    "fonte": "Estradão - Jornal do Carro",
-    "data_coleta": "2026-07-02T15:41:45.281916"
   }
 ]
