@@ -1,5 +1,12 @@
 [
   {
+    "id": "65a7eabc3770f8662eb4b43534eb42c4",
+    "titulo": "Diesel, juros e mão de obra fazem transporte de cargas ficar R$ 133 bilhões mais caro em 2026Despesas com transporte rodoviário devem passar de R$ 1 trilhão neste ano, e as empresas projetam nova alta dos custos em 2027",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/diesel-juros-e-mao-de-obra-fazem-transporte-de-cargas-ficar-r-133-bilhoes-mais-caro-em-2026/",
+    "fonte": "Estradão - Jornal do Carro",
+    "data_coleta": "2026-12-31T18:30:21.403001"
+  },
+  {
     "id": "1827c833e5cf5b3af42f3e85b76ef873",
     "titulo": "Reforma tributária e fim da escala 6x1 devem encarecer o frete em 2027; veja o que mudaNova CBS, jornada menor e reoneração da folha entram em vigor ao mesmo tempo e pressionam os custos das transportadoras a partir de janeiro",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/reforma-tributaria-e-fim-da-escala-6x1-devem-encarecer-o-frete-em-2027-veja-o-que-muda/",
@@ -6991,12 +6998,5 @@
     "link": "https://www.estadao.com.br/jornal-do-carro/por-mais-de-r-13-milhao-caminhao-mais-potente-do-brasil-atrai-clientela-especial/",
     "fonte": "Estradão - Jornal do Carro",
     "data_coleta": "2026-07-02T21:12:59.978157"
-  },
-  {
-    "id": "dc13c48ab8a39b92a426386575d95543",
-    "titulo": "Recursos do Move Brasil 2, para caminhões e ônibus, estão esgotados",
-    "link": "https://www.autodata.com.br/noticias/2026/07/02/recursos-do-move-brasil-2-para-caminhoes-e-onibus-estao-esgotados/107681/",
-    "fonte": "AutoData",
-    "data_coleta": "2026-07-02T19:36:27.057493"
   }
 ]
